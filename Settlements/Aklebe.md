@@ -10,3 +10,4 @@
 >Demonym(s): Aklebian
 >Dominant Culture: [[Ailepira]]
 >Dominant Religion: [[Setting/Religions/Solari Religion/index|Solari]]
+
