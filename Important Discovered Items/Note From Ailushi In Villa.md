@@ -1,3 +1,6 @@
+---
+summary: "The Note From Ailushi In Villa is a short, unsigned piece of free verse dated the 12th of Hanoshi 700 IOG, written in the year of Lai Puli Ozi and Rai Tabati Utiri. Its author reflects on the day a place once ruled by a group became a place ruled by one, and on stealing the name of an ancient Arksi to hide a name that must not be known. He declares that he shall henceforth be known as Puli Ailushi Libisai."
+---
 In the year of [[Lai Puli Ozi]] and Rai Tabati Utiri 
 [[Setting/Semantics/Dating/index|12th day of the month of Hanoshi 700 IOG]]
 

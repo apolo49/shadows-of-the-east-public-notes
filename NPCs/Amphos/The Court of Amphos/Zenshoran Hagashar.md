@@ -8,6 +8,7 @@ aliases:
   - Donpotes
   - Donpotes da Tagaminase
   - The Donpotes da Tagaminase
+summary: "Zenshoran Hagashar, styled the Donpotes da Tagaminase and popularly known as the Lion of the East, is a Tabaxi general who commands the armed forces of the Eastern Solari Empire. Born in Daxing, he emigrated west about twenty-five years ago and rose swiftly to earn the Emperor's personal trust, bringing eastern knowledge and experimental weaponry to the Tagaminase. His private life is little documented: he has an estranged, unnamed daughter, and is rumoured to have quietly intervened on behalf of the slum vigilante known as the Freedom Cat."
 ---
 >[!infobox|wikipedia]
 ># Zenshoran Hagashar

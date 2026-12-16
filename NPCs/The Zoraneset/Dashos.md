@@ -2,6 +2,7 @@
 title: Dashos
 aliases:
   - Das Hos
+summary: "Dashos, also known as 'Das Hos', was a human rower aboard the Zoraneset and the murderer of its captain, Mari Shkari. A religious and racial supremacist, he believed he was carrying out the will of the war god Nari and putting the Solari in their place for thinking themselves superior to the Aeia. He had also been the previous owner of the puppy Pupolas Crate."
 ---
 >[!infobox|wikipedia]
 ># Dashos

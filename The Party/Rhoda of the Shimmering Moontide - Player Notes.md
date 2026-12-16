@@ -4,6 +4,7 @@ aliases:
   - Rhoda
   - Rhoda of the Shimmering Moontide
   - The Luminous Bard
+summary: "Rhoda of the Shimmering Moontide, the Luminous Bard, is a merfairy bard born beneath the full moon over the bioluminescent Shimmering Moonrise Reefs. Tattooed, pierced and flame-haired, she carries a self-built glowing drum and a store of ancient lore-songs once used to record wars, treaties and forgotten heroes. She left the Council of Tides to live as a wandering performer on land, where, she eventually found the Wind Elemental Stone. Shortly after this she perished in a blaze at the military checkpoint outside Gornama."
 ---
 >[!infobox|wikipedia]
 ># Rhoda

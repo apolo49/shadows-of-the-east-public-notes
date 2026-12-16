@@ -10,6 +10,7 @@ aliases:
   - Amphosian Empire
   - Amphosphian Empire
   - Eastern Solari Empire
+summary: "The Empire of Solara, also called the Solari Empire or the Eastern Solaran Empire, is the dominant imperial power of the eastern reaches of Shul in the present era. Ruled from Amphos as a hereditary empire, it is administered through fortified keeps that issue travel papers and garrisoned by a standing military under the Donpotes da Tagaminase, Zenshoran Hagashar. Its history reaches back to Puli Komitani's refounding of Amphos some seven hundred years ago, and in 1782 IOG it is troubled by an unexplained military redeployment towards Itrea and the disappearance of Lady Ellowen Aurelian Vale, betrothed to the Prince."
 ---
 >[!infobox|wikipedia]
 ># Empire of Solara

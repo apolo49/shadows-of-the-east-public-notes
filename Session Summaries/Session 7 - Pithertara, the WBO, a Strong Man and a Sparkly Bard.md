@@ -1,3 +1,6 @@
+---
+summary: "Session 7 follows the Zoraneset's arrival at Pithertara a little after half past one on the 4th of Hanomi 1782 IOG, at the same docks where Dashos had been dragged off in irons and Masha put to death. In the great square the party finds a World Bodybuilding Order strongman exhibition dominated by John Ironchest, and meets the luminous bard Rhoda of the Shimmering Moontide. Riley pores over a burnt manuscript on his Tabaxi heritage, Ellowen questions a soldier about the Prince's mission to Itrea and the Donpotes Zenshoran, and that night she unknowingly casts Ray of Frost in her sleep."
+---
 _[[Setting/Semantics/Dating/index|4th Hanomi, 1782 IOG]]_
 
 [[The Zoraneset]] came into [[Campaign 2 - Shadows of the East/Player Notes/Settlements/Pithertara|Pithertara]] a little after half past one, her hull settling against the southern docks where the gulls were loudest and the smell of tar and brine was thickest. It was the same stretch of stone quay where, not so long ago, [[Dashos|Dashos]] had been dragged off in irons, and where [[Masha|Masha]] had been put to death by the city watch for the fire she'd set at [[The Great Palace of Amphos|The Great Palace in Amphos]]. Nobody said as much aloud. Nobody needed to.

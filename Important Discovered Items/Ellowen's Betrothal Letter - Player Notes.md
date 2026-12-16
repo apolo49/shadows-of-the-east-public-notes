@@ -1,5 +1,6 @@
 ---
 title: Ellowen's Betrothal Letter
+summary: "Ellowen's Betrothal Letter is a formal missive written in Aeikas by Emperor Bardashes Koronuganamon to Alaric Aurelian Vale, Duke of Brackenfall, announcing that the duke's daughter, Lady Ellowen, is betrothed to the imperial heir, Prince Tukue of House Potes. It sets the rites for High Summer at the Festival of the Unconquered Sun in Amphos, promises the House the protection of the Tagaminase, and warns that the Vanguard will arrive to escort her and will not announce themselves twice. The letter is now in Ellowen's possession."
 ---
 >[!infobox|wikipedia]
 ># Ellowen's Betrothal Letter

@@ -1,3 +1,6 @@
+---
+summary: "Wiesen is the capital city of the Duchy of Brackenfall, in Wiess County, with a population of 5,621. Its people, the Wiesers, are of Brackenfallian culture, in the Hertenwe tradition, and follow the Solari religion. It is the birthplace of Ellowen Aurelian Vale."
+---
 >[!infobox|wikipedia]
 ># Wiesen
 >Wiesen ([[Brackenfallian]])

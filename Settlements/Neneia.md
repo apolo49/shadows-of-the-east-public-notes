@@ -1,3 +1,6 @@
+---
+summary: "Neneia is a village of 363 people in Itria Province in the Eastern Solaran Empire. Its inhabitants, the Neneians, are of Aeia culture and follow the Solari religion."
+---
 >[!infobox|wikipedia]
 ># Neneia
 >Neneia ([[Aeikas]])

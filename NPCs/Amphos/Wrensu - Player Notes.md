@@ -1,5 +1,6 @@
 ---
 title: Wrensu
+summary: "Wrensu is a Goliath criminal of Amphos, born in 1737 IOG, who serves as handler and coordinator of illicit work and as adoptive father to Riley. From the shared home he keeps a network of informants and selects the targets, from the archives of the Great Palace to the Elemental Stones at the Temple to Tolaume, relying on Riley's speed and small stature to carry out each job. Pragmatic and cautious, he keeps a close eye on the military and political movements of the city."
 ---
 >[!infobox|wikipedia]
 ># Wrensu

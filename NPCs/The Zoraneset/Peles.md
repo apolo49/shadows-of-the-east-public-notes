@@ -3,6 +3,7 @@ title: Peles
 aliases:
   - Pez
   - Pez Dispenser
+summary: "Peles, also called Pez, is a seventeen-year-old rower aboard the Zoraneset and a devoted follower of the World Bodybuilding Order. Thin, underfed and nervous, but resilient and optimistic, he serves under Captain Big Beefy Bob and idolises John Ironchest, who signed his carved figure of the champion with the name Pez. Peles embraced the error as a new, more confident identity."
 ---
 >[!infobox|wikipedia]
 ># Peles

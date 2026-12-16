@@ -1,5 +1,6 @@
 ---
 title: Woubble
+summary: "Woubble is a tiny, lawful good gelatinous ooze who speaks in broken Common and a great many blorps. Faintly acidic to the touch yet harmless to his friends, he can hold a tiny creature or a few small objects inside his body, bounce up to ten feet, and spur allies on by taking the Help action. Despite his size he can shield himself and engulf very small creatures."
 ---
 Tiny Ooze, Lawful Good
 

@@ -1,3 +1,6 @@
+---
+summary: "Session 8 covers the morning and departure of the 5th of Hanomi 1782 IOG. Riley wakes frozen to his breakfast and burns himself free with his fire stone, John secures travel papers for his apprentice Ulriki and learns that Ellowen's disappearance has become a diplomatic incident, and Ellowen studies Woubble, who recoils from the elemental stones. With crew roles assigned under Captain Big Beefy Bob, the Zoraneset sails south for Myrneleu, and that night each stone speaks, revealing that the stones were once eight and are now seven."
+---
 # Leaving Pithertara
 
 *[[Setting/Semantics/Dating/index|5th Hanomi, 1782 IOG]]*

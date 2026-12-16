@@ -2,6 +2,7 @@
 title: Ulriki
 aliases:
   - Old Ricky
+summary: "Ulriki, nicknamed Old Ricky, is an impoverished boy of Solari descent who appears to be about sixteen. He walked 270 days from Jantani in the Caliphate of Lqlima, through the desert and across the provinces of the Eastern Solaran Empire, to reach Akrossa, where he spent three months gathering food and money to carry on towards Wiesen in Brackenfall."
 ---
 >[!infobox|wikipedia]
 ># Ulriki

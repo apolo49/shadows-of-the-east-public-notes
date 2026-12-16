@@ -1,3 +1,6 @@
+---
+summary: "Ellowen's Book is an unattributed volume of at least 1,300 years' age, bound in white leather with gold ornamentation and a single red stone set into its cover. Found by Riley in the archives of the Temple to Tolaume in Amphos on the 1st of Hanomi 1782 IOG and liberated by Ellowen, it speaks to its possessor in Aeikas during nightly meditation, one verse at a time. The passages recorded so far are the memoir of Atiri, a man born in Solaum who was enslaved in Itrea and later taught by a stranger who gave him his name."
+---
 >[!infobox|wikipedia]
 ># Ellowen's Book
 >![[ellowens_book.webp|250]]

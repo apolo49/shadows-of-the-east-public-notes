@@ -3,6 +3,7 @@ aliases:
   - Riley
   - The Freedom Cat
 title: Riley
+summary: "Riley, known as the Freedom Cat, is a half-Tabaxi rogue born in Amphos in 1762 IOG and raised by his adoptive father, the Goliath Wrensu. A thief and local hero of the slums, he began the heist on the Temple to Tolaume and became bound to the Fire Stone. His loss of Wrensu and his home, a growing dependence on drink and the pull of the stone weigh on him as he flees Amphos with the party."
 ---
 >[!infobox|wikipedia]
 ># Riley

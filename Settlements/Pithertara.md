@@ -1,3 +1,6 @@
+---
+summary: "Pithertara is a coastal provincial capital of the Eastern Solaran Empire and the seat of Pithertara Province, with a population of 8,158. Built in the old Solari coastal style, it has a harbour and drinking houses along the shore, a noble keep and barracks to the west, and a great market square where a blackened, unreadable obelisk of Puli Komitani's era stands. It hosts a chapter of the World Bodybuilding Order and was the party's point of departure for the voyage south towards Myrneleu and Itria Province."
+---
 >[!infobox|wikipedia]
 ># Pithertara
 >Pithertara ([[Aeikas]])

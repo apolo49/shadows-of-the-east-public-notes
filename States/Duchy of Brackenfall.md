@@ -1,6 +1,7 @@
 ---
 aliases:
   - Brackenfall
+summary: "The Duchy of Brackenfall is a hereditary duchy governed from Wiesen by Duke Alaric Aurelian Vale, whose heir apparent is his daughter, Lady Ellowen. A temperate river duchy known for its libraries, monasteries and fertile farmland, it uses Old Common and Aeikas as its official languages and reckons time by the Solari calendar. Its ties with the Eastern Solaran Empire are cemented by Ellowen's betrothal to the Prince."
 ---
 >[!infobox|wikipedia]
 ># Duchy of Brackenfall
