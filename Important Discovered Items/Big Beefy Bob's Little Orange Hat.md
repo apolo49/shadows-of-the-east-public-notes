@@ -1,5 +1,6 @@
 ---
 title: Big Beefy Bob's Little Orange Hat
+summary: "Big Beefy Bob's Little Orange Hat is the signature headwear of the adventurer Big Beefy Bob, a small orange hat adorned with the symbol of the cult to which he belongs. Its wearer credits it with untold charisma and a coolness beyond compare, and with making him look beefier still. Whether the hat ties Bob to the First Puli remains a question only Bob can answer."
 ---
 >[!infobox|wikipedia]
 ># Big Beefy Bob's Little Orange Hat

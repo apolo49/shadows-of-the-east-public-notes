@@ -1,5 +1,6 @@
 ---
 title: The Prince
+summary: "The Prince is the heir to the throne of the Eastern Solaran Empire, ruling from Amphos as a central figure of the regime that upholds the laws and prestige of the old Solaran Empire. Appearing to be about twenty, he has so far met the party only as a hooded stranger: writing alone at the Heavy Head Inn, quietly winning a game of cups at the Panting Shadow, and later glimpsed aboard a royal ship bound for Itrea. Ellowen has recognised him as her betrothed but has kept it from her companions."
 ---
 >[!infobox|wikipedia]
 ># The Prince

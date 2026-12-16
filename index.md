@@ -1,5 +1,6 @@
 ---
 title: Player Notes
+summary: "The Player Notes index is the players' portal to everything recorded after each session, from discovered lore to story points, with sessions made available as each one concludes. Players can add their own discoveries through the comment section at the foot of each page, or by cloning the public repository and adding their own files."
 ---
 This is a portal to all notes made by Joe for the players after the campaign and will include all pieces of discovered lore and story points. Sessions and story points will become available to players after each session is concluded.
 

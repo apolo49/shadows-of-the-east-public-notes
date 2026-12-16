@@ -1,3 +1,6 @@
+---
+summary: "The Rileywich is a sandwich, and a small but growing family of variants, invented by Riley, cook of the Zoraneset, at the Heavy Head Inn on the road to Aklebe. The best-documented variation, the Grilled Cheese Rileywich, was born in Pithertara when Riley freed his frozen face from a table with the heat of his fire stone, while a toasted garlic version later stretched the ship's meagre stores across the crossing to Myrneleu. It remains his primary documented culinary credential."
+---
 >[!infobox|wikipedia]
 ># Rileywich
 >######

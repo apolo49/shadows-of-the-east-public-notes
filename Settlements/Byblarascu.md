@@ -1,3 +1,6 @@
+---
+summary: "Byblarascu is a city of 2,208 people in Athmolis Province in the Eastern Solaran Empire. Its inhabitants, the Byblarascians, are largely of Ailepira culture and follow the Solari religion. The traveller Ulriki passed through it on his long journey west."
+---
 >[!infobox|wikipedia]
 ># Byblarascu
 >Byblarascu ([[Aeikas]])

@@ -1,5 +1,6 @@
 ---
 title: Tabtab
+summary: "Tabtab is a court-affiliated apothecary in the service of the Prince of Amphos, a so-called catfire of Tabaxi and elven blood who appears to be about sixteen. Intelligent, perceptive and politically protected, she recognised Lady Ellowen on sight at the Panting Shadow and nearly gave away sensitive information, while shrugging off Riley's attempts to deceive and rob her. A diary found in her room recorded medication and dosages for the Prince's headaches."
 ---
 >[!infobox|wikipedia]
 ># Tabtab

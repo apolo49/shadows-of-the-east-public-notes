@@ -1,3 +1,6 @@
+---
+summary: "Tolaunena Pashor, known as Solari Fire, is an incendiary substance of petroleum, honey, tree sap and resin developed by the Eastern Solari Empire as naval ordnance. Expelled under pressure from bow-mounted siphons, it clings to whatever it strikes and is notoriously hard to extinguish. Its recipe is a closely guarded state secret, and stocks of it aboard the Zoraneset were used against the merfolk, though crew note uneasily that it endangers the ship herself."
+---
 >[!infobox|wikipedia]
 ># Tolaunena Pashor
 >Solari Fire

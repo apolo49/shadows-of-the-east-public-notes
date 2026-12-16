@@ -1,3 +1,6 @@
+---
+summary: "The Elemental Stones are ancient stones said to bind themselves to chosen possessors across Tara, though it is unknown why they choose as they do or what they intend. Each carries a fragment of something older than kingdoms: the Fire Stone presses its bearer to act, the Water Stone responds like a spilt cup, the Earth Stone is patient, the Soul Stone reveals and remembers, and the Power Stone demands. To hold one, the account concludes, is not to wield power but to be shaped by it."
+---
 # Elemental Stones
 
 Across Tara, there are said to be ancient stones that bind themselves to their chosen possessors. It is unknown why they choose the people they do or what they intend. Each carries a fragment of something older than kingdoms, older than memory. To hold one is not to wield power, but to be shaped by it.

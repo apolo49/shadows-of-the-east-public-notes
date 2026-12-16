@@ -2,6 +2,7 @@
 title: Mashageta
 aliases:
   - Masha
+summary: "Masha, or Mashageta, was a Firbolg cleric who joined the party while gambling at the Panting Shadow, where she was earning money to reach Itrea under the guidance of her trickster goddess. Known to have bombed the Great Palace of Amphos with gunpowder, she became a prime suspect in the murder of Captain Mari Shkari aboard the Zoraneset. She was beheaded at Pithertara on the 4th of Hanomi 1782 IOG for attempted regicide and terrorism."
 ---
 >[!infobox|wikipedia]
 ># Mashageta

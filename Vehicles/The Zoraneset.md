@@ -1,3 +1,6 @@
+---
+summary: "The Zoraneset is a Solari bireme dromon-class battleship of the Eastern Solaran Empire, armed with a bow-mounted siphon and ballistae and shielded along her sides. Driven by oars in harbour and sail on the open sea, she carries a complement of around 250 and a hold large enough for livestock and warhorses. Once captained by Mari Shkari, she is now commanded by Big Beefy Bob, and left Pithertara on the 5th of Hanomi 1782 IOG for Myrneleu en route to Itria Province."
+---
 >[!infobox|wikipedia]
 ># The Zoraneset
 >###### Bireme Dromon Class Battleship

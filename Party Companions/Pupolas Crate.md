@@ -2,6 +2,7 @@
 title: Pupolas Crate
 aliases:
   - Pupolas
+summary: "Pupolas Crate is a tiny, lawful good puppy who once belonged to the murderer Dashos and now travels with Big Beefy Bob. His overwhelming cuteness imposes disadvantage on every attack against him and bruises the heart of any attacker who connects, while his keen nose and nimble climbing make him a capable scout. He is vulnerable to cold, immune to psychic damage, and given to bursts of bubbly, improbable song."
 ---
 Tiny Beast, Lawful Good
 

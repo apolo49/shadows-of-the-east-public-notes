@@ -4,6 +4,7 @@ aliases:
   - Bob
   - Magnus Mitis
 title: Big Beefy Bob
+summary: "Big Beefy Bob is a half-orc fighter and barbarian born in Svampen, in the Kingdom of Weinland, in 1757 IOG. Given by his parents as a child to the Cult of Paroshinat, he remembers nothing of his past and is travelling to recruit for the cult and learn about the world beyond it. Bound to the Soul Stone, he is tormented by Dead Dreams and speaks with the First Puli, and he identified the murderer aboard the Zoraneset."
 ---
 >[!infobox|wikipedia]
 ># Big Beefy Bob

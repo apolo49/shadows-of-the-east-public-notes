@@ -4,6 +4,7 @@ aliases:
   - John
   - Ironchest
 title: John Ironchest
+summary: "John Ironchest is a human Eldritch Knight and champion bodybuilder from the Duchy of Dornsia, discovered by the party at a World Bodybuilding Order competition in Pithertara. Having reached a peak none of his rivals could match, he travels in search of like-minded souls who might reawaken his lost spark. He is the bearer of the Power element, defined by discipline, endurance and a singular devotion to self-improvement."
 ---
 >[!infobox|wikipedia]
 ># John Ironchest

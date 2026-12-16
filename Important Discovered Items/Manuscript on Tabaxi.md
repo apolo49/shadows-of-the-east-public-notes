@@ -1,5 +1,6 @@
 ---
 title: Manuscript on Tabaxi
+summary: "On the Origin and Disposition of the Tabaxi People is a damaged compendium compiled by the praetor-historian Kallisthenos Haemi of the Bureau of Imperial Records in Amphos and commissioned under Emperor Bardashes in 1779 IOG. Drawing on the records of the First Embassy to Daxing, merchant letters from the continent of As and a single first-hand testimony, it surveys the Tabaxi's homeland, character and scattered presence within the Empire, including their half-Tabaxi descendants and slave-market records from Itrea. Large portions of the text have been burnt away or omitted."
 ---
 *\[All dashes are burnt off or omitted pieces of text\]*
 

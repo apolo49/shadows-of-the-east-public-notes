@@ -4,6 +4,7 @@ aliases:
   - Lady Ellowen
   - Ellowen of Brackenfall
   - Lady Ellowen of Brackenfall
+summary: "Ellowen Aurelian Vale of Brackenfall is a half-elf wizard born in Wiesen in 1758 IOG, the only child of Duke Alaric Aurelian Vale and heir to the Duchy of Brackenfall. Reserved, composed and literate in classical Solari, Common and Aeikas, she is bound to the Water Stone and guards a hidden identity beneath her restraint. She has been betrothed to the Prince of Amphos, a fact she has not shared with her companions."
 ---
 >[!infobox|wikipedia]
 ># Ellowen Aurelian Vale of Brackenfall

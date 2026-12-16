@@ -1,5 +1,6 @@
 ---
 title: Mari Shkari
+summary: "Mari Shkari was a Grung sailor and soldier who served as captain of the imperial warship Zoraneset. Authoritative, pragmatic and direct, he kept a short-handed crew in order by giving members of the party officer roles, and he shared history and myth about powerful elemental figures. His murder during the voyage destabilised command and forced the party into an investigation."
 ---
 >[!infobox|wikipedia]
 ># Mari Shkari

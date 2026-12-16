@@ -1,3 +1,6 @@
+---
+summary: "Ethel is a town of 1,644 people in Armth County in the Duchy of Brackenfall. Its inhabitants, the Ethelians, are of Ethelian culture, part of the Kusgau tradition, and follow the Solari religion."
+---
 >[!infobox|wikipedia]
 ># Ethel
 >Ethel ([[Brackenfallian]])

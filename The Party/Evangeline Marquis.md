@@ -5,6 +5,7 @@ aliases:
   - Princess Evangeline Marquis of Eivia
   - Yvaquis
 title: Yvaquis
+summary: "Evangeline Marquis, known as Yvaquis, is a human cleric born in Sassux in the Kingdom of Eivia. She was drawn to the Earth Stone during the heist at the Temple to Tolaume and has since shown a profound connection to the land, communing with it and reshaping terrain. A perceptive and secretive noblewoman, her true identity was accidentally revealed during the voyage aboard the Zoraneset."
 ---
 >[!infobox|wikipedia]
 ># Evangeline Marquis

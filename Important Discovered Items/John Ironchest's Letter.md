@@ -1,5 +1,6 @@
 ---
 title: John Ironchest's Letter
+summary: "John Ironchest's Letter is a summons written in ornate, archaic language by Leofric Wordbear, Emissary of the World Bodybuilding Order, to its once-celebrated member John Ironchest. It announces a gathering of the Order in the harbour town of Pithertara, described not as a mere contest but as a weighing of those who still hold their shape against time and unrest, and assures Ironchest that his name was spoken without hesitation."
 ---
 [[John Ironchest - Player Notes|John Ironchest]], Peak-Bearer of the High Holds, Living breadth of the Set, Once-kinhelmed staple of the [[World Bodybuilding Order]]
 
