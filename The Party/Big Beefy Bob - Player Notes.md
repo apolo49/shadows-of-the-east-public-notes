@@ -24,7 +24,7 @@ summary: "Big Beefy Bob is a half-orc fighter and barbarian born in Svampen, in 
 Throughout the campaign, Bob experiences increasingly intense supernatural phenomena, including recurring “Dead Dreams” and direct communication from entities such as the [[First Puli]]. These visions, combined with his role as both protector and investigator, such as identifying the killer aboard [[The Zoraneset]], position him as a figure deeply connected to death, memory, and the unseen forces shaping the world.
 
 # Backstory
-When Bob was young his parents gave him to [[Cult of Paroshinat|a cult]]. His parents had put him into the cult as he was very boisterous and strong, and they felt like he was "too much to handle." When he joined the cult, that was when he was given the name Big Beefy Bob. It was also when he was given the little orange hat that he always wears.
+When Bob was young his parents gave him to [[Campaign 2 - Shadows of the East/DM Notes/Organisations/Cult of Paroshinat|a cult]]. His parents had put him into the cult as he was very boisterous and strong, and they felt like he was "too much to handle." When he joined the cult, that was when he was given the name Big Beefy Bob. It was also when he was given the little orange hat that he always wears.
 
 Big Beefy Bob cannot remember anything from his past, and believes he was born in the cult, and that he was only brought to life to do what the cult leader tells him to. He doesn't really understand what a family actually is.
 

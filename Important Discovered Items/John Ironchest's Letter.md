@@ -30,6 +30,6 @@ ebb, if you must.
 Either way, the Order watches.
 
 By insail and spoken weight,  
-[[Leofric Wordbear]]  
+[[Campaign 2 - Shadows of the East/DM Notes/Notable NPCs/WBO/Leofric Wordbear]]  
 Emissary of the World Bodybuilding Order  
 Keeper of rosters, Sender of Oaths

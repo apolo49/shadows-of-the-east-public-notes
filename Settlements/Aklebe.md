@@ -14,3 +14,6 @@ summary: "Aklebe is a provincial capital city of the Eastern Solaran Empire, sea
 >Dominant Culture: [[Ailepira]]
 >Dominant Religion: [[Setting/Religions/Solari Religion/index|Solari]]
 
+## Landmarks
+
+### The Panting Shadow

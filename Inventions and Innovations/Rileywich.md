@@ -20,7 +20,7 @@ The **Rileywich** is a sandwich, and small but growing family of sandwich varian
 ## Original
 Created by placing cuts of cured meat between slices of bread at the [[The Heavy Head Inn]] on the road to [[Campaign 2 - Shadows of the East/Player Notes/Settlements/Aklebe|Aklebe]], Riley created the original Rileywich here to much fanfare of the party, excluding [[Big Beefy Bob - Player Notes|Big Beefy Bob]] who preferred his gruel.
 
-## Grilled Rileywich
+## Grilled Cheese Rileywich
 The best-documented variant to date, the **Grilled Cheese Rileywich**, was invented under less than ideal circumstances at an inn in [[Campaign 2 - Shadows of the East/Player Notes/Settlements/Pithertara|Pithertara]]. Riley had woken to find his face frozen to a bowl of cheese and bread left out overnight — the unintended result of a stray Ray of Frost cast by a sleeping [[Ellowen Aurelian Vale|Ellowen]] — and, on her suggestion, used his own fire stone to thaw himself free. The heat melted the cheese directly onto the table in the process, and Riley, mid-crisis, claimed the result on the spot as a new variation on his existing recipe. His thanks to Ellowen for the assist were noted at the time as heavily, and audibly, sarcastic.
 
 ## Garlic Toast Rileywich

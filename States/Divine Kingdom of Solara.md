@@ -1,5 +1,10 @@
 ---
-summary: "The Divine Kingdom of Solara, whose motto is Shila Arami Solaumiko, is a divine elected monarchy governed from its capital, Solaum, by a divine king. Its official language is Solari, and its people are known as Solari or Solaran. It reckons time by the Solari calendar."
+summary: The Divine Kingdom of Solara, whose motto is Shila Arami Solaumiko, is a divine elected monarchy governed from its capital, Solaum, by a divine king. Its official language is Solari, and its people are known as Solari or Solaran. It reckons time by the Solari calendar.
+aliases:
+  - Solara
+  - Kingdom of Solara
+  - Solaran Kingdom
+  - Solari Kingdom
 ---
 >[!infobox|wikipedia]
 ># Divine Kingdom of Solara

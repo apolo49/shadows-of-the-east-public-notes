@@ -361,7 +361,7 @@ Below decks, Riley — utterly unaware they'd already left port — felt the kit
 
 Riley's head dropped. "Oh, yeah..." He turned back toward the stairs. "...Okay, I'm going back down."
 
-The tugboats cast off, and the Zoraneset was alone in open water. Ellowen navigated using the map Riley had given her, employing a lodestone technique borrowed from the eastern peoples of [[As]] and [[Divine Empire of Daxing|Daxing]] — far more reliable than reading stars, birds, or fish. She called out their heading to Bob, who relayed it to Rhoda entirely wrong.
+The tugboats cast off, and the Zoraneset was alone in open water. Ellowen navigated using the map Riley had given her, employing a lodestone technique borrowed from the eastern peoples of [[As]] and [[Daxing|Daxing]] — far more reliable than reading stars, birds, or fish. She called out their heading to Bob, who relayed it to Rhoda entirely wrong.
 
 "We need to go that way," he said, pointing east, following the wind of [[Aushuzi]]. Rhoda adjusted accordingly.
 

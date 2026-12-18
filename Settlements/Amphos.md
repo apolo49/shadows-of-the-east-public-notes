@@ -13,3 +13,17 @@ summary: "Amphos is the capital city of the Eastern Solaran Empire, seat of the 
 >Demonym(s): Amphosian
 >Dominant Culture: [[Ailepira]]
 >Dominant Religion: [[Setting/Religions/Solari Religion/index|Solari]]
+
+## Landmarks
+
+### Temple to Tolaume
+
+### Northen Slums
+
+### The Great Palace of Amphos
+
+### Academy of the Arcane
+
+### Bureau of Imperial Records
+
+### Solar Basilica of Amphos

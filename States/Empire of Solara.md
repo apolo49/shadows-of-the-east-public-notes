@@ -70,7 +70,7 @@ Travel between Solara and neighbouring or client territories requires official p
 
 ## Military
 
-The Solari military is headed by an officer bearing the title Donpotes da Tagaminase, presently held by Zenshoran Hagashar, a tabaxi who is said to have come from [[Divine Empire of Daxing|another country]] entirely before rising to his current position after befriending the crown some twenty years prior. He is one of only two tabaxi confirmed by the most recent Amphos census — a count that notably excludes the slum districts of the capital, where at least one more tabaxi is known to have lived, unrecorded.
+The Solari military is headed by an officer bearing the title Donpotes da Tagaminase, presently held by Zenshoran Hagashar, a tabaxi who is said to have come from [[Daxing|another country]] entirely before rising to his current position after befriending the crown some twenty years prior. He is one of only two tabaxi confirmed by the most recent Amphos census — a count that notably excludes the slum districts of the capital, where at least one more tabaxi is known to have lived, unrecorded.
 
 Soldiers of the Solari military are routinely posted across the breadth of the Empire and beyond — Amphos, Pithertara, Mormegalia, and, increasingly, Itrea — often with little notice or explanation given to the rank and file. Veteran status, marked by badges such as the one issued at the Northern Border with the [[Duchy of Dornsia]], carries recognised privileges even outside active service, including reduced fees for civil administrative matters such as travel documentation.
 

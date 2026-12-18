@@ -1,0 +1,5 @@
+---
+title: Atiri
+aliases:
+  - Atiri
+---

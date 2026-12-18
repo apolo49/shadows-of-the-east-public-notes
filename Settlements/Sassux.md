@@ -5,7 +5,7 @@ summary: "Sassux is the capital city of the Kingdom of Eivia, in the County of A
 ># Sassux
 >Sassux ([[Eivian]])
 >###### Capital City
->Country: [[Eivia]]
+>Country: [[Kingdom of Eivia]]
 >County: [[County of Aberteiraber|Aberteiraber]]
 >
 >Population: 11,751
